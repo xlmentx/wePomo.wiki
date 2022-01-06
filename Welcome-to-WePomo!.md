@@ -30,7 +30,7 @@ The team at WePomo is composed of 8 students who attend the University of Califo
 <img src="https://raw.githubusercontent.com/xlmentx/AriHCortes.github.io/gh-pages/Me.jpg" width="300" align="right">
 <h3>Ari Cortes</h3>
 </p>Hello, my name is Ari Cortes. I am working on a Bachelors in Computer Engineering and work part-time as IT field support. I am able to read and draw electronic wiring diagrams, design analog/digital circuits, and have experience with signal manipulation. I am also fluent in Java, write software on my free time, and have 5 years of management/leadership experience.</p>
-<a href="https://github.com/xlmentx"><b>Personal site</b></a>
+<a href="https://linkedin.com/in/ari-cortes-a62ba2183"><b>Personal site</b></a>
 </td></tr>
 <tr><td>
 <img src="https://j1ah0ng.xyz/images/me.jpg" align="left" width="300">
