@@ -1,3 +1,6 @@
+# Welcome to WePomo!
+Welcome to WePomo's Pomodoro Timer Repository! Designed and built by Group 20 of the WI21 CSE 110 class!
+
 <h2>Time Is Money.</h2>
 
 <img src="https://github.com/xlmentx/wePomo/blob/media-assets/admin/assets/beautiful.png" alt="WePomo's Logo" width="300" align = "right"/>
